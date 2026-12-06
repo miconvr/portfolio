@@ -1988,6 +1988,7 @@ article h1 { margin-top: .5rem }
 }
 @media (max-width: 40rem) {
   .cert-link { gap: .4rem }
+  .cert-verify-label { flex-basis: 100% }
   .cert-link a { padding-inline: .6rem }
 }
 
