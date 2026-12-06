@@ -1963,8 +1963,8 @@ article h1 { margin-top: .5rem }
   .entry h2:has(> .cert-badge) { justify-content: space-between; align-items: center; gap: 1rem; line-height: 1.25 }
   .entry h2:has(> .cert-badge) .cert-badge { height: 3.5rem; margin: 0 }
 }
-/* Certificates: credential button, same look as the overview links */
-.cert-link { margin: 1rem 0 0 }
+/* Certificates: provider verification buttons */
+.cert-link { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin: 1rem 0 0 }
 .cert-link a,
 .cert-link a:hover,
 .cert-link a:focus-visible {
@@ -1975,7 +1975,7 @@ article h1 { margin-top: .5rem }
   color: var(--muted); transform-origin: center;
   transition: transform .18s ease, color .15s, border-color .15s;
 }
-.cert-link a .ico { display: block; flex: none; width: 1.05rem; height: 1.05rem; margin: 0 }
+.cert-link a .cert-provider { display: block; flex: none; width: 18px; height: 18px }
 .cert-link a:hover,
 .cert-link a:focus-visible {
   color: var(--ink); border-color: color-mix(in srgb, var(--ink) 35%, var(--line)); transform: scale(1.06);
